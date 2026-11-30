@@ -1,2 +1,3 @@
 node_modules/
-out/
+out/*
+!out/anna-clara-reels-1080x1920.mp4
