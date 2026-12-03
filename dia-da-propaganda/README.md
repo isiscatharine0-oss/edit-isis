@@ -16,7 +16,8 @@ npm run media
 # 2) prévia interativa
 npm run studio
 # 3) render final (MP4 H.264)
-npm run render            # -> out/mercado-dia-da-propaganda.mp4
+npm run render:final      # -> out/Mercado_DiaDaPropaganda_Reels_1080x1920.mp4
+                          #    (vídeo + áudio masterizado: -14 LUFS, pico -1 dBTP)
 ```
 
 Sem acesso ao download do Chrome Headless Shell, aponte um Chromium local:

@@ -11,7 +11,7 @@ import {voiceLevel} from './lib/voice';
  * Áudios originais das campanhas: silenciados (ver CampaignFrame). Som ambiente da gravação
  * real: pontual, baixo (ver Scene06Revelacao).
  */
-const MUSIC = 0.5;
+const MUSIC = 0.28;
 const SFX: [string, number, number][] = [
   // [efeito, frame, volume]
   ['esfera-ativacao', cue('s1_oi', 'start', -1.2), 0.32],
