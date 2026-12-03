@@ -1,0 +1,182 @@
+{
+  "source": "audio/narracao-guia.wav",
+  "isGuide": true,
+  "duration": 69.203,
+  "segments": [
+    {
+      "id": "s1_oi",
+      "scene": 1,
+      "text": "Oi!",
+      "start": 1.5,
+      "end": 1.928
+    },
+    {
+      "id": "s1_cheguei",
+      "scene": 1,
+      "text": "Eu cheguei por agora e sou aquele tipo de novidade que facilita tudo!",
+      "start": 2.328,
+      "end": 6.336
+    },
+    {
+      "id": "s1_comigo",
+      "scene": 1,
+      "text": "Comigo, todo mundo acha que pode",
+      "start": 6.686,
+      "end": 8.732
+    },
+    {
+      "id": "s1_card",
+      "scene": 1,
+      "text": "criar um card,",
+      "start": 8.792,
+      "end": 9.899
+    },
+    {
+      "id": "s1_texto",
+      "scene": 1,
+      "text": "formular um texto,",
+      "start": 10.039,
+      "end": 11.3
+    },
+    {
+      "id": "s1_video",
+      "scene": 1,
+      "text": "montar um vídeo,",
+      "start": 11.44,
+      "end": 12.53
+    },
+    {
+      "id": "s1_ideias",
+      "scene": 1,
+      "text": "organizar ideias...",
+      "start": 12.67,
+      "end": 14.02
+    },
+    {
+      "id": "s2_comando",
+      "scene": 2,
+      "text": "É só me dar um comando, escolher o prompt certo para criar qualquer propaganda e pronto!",
+      "start": 14.97,
+      "end": 19.709
+    },
+    {
+      "id": "s2_quer",
+      "scene": 2,
+      "text": "Quer dizer...",
+      "start": 20.859,
+      "end": 21.738
+    },
+    {
+      "id": "s2_quase",
+      "scene": 2,
+      "text": "quase pronto…",
+      "start": 22.338,
+      "end": 23.32
+    },
+    {
+      "id": "s3_mas",
+      "scene": 3,
+      "text": "Mas, pensando bem, a propaganda sempre teve seus recursos para transformar ideias em comunicação.",
+      "start": 24.67,
+      "end": 30.058
+    },
+    {
+      "id": "s3_radio",
+      "scene": 3,
+      "text": "Já passou pelo rádio,",
+      "start": 30.458,
+      "end": 31.86
+    },
+    {
+      "id": "s3_jornais",
+      "scene": 3,
+      "text": "ganhou as páginas dos jornais,",
+      "start": 32.16,
+      "end": 33.951
+    },
+    {
+      "id": "s3_tv",
+      "scene": 3,
+      "text": "chegou à televisão,",
+      "start": 34.251,
+      "end": 35.446
+    },
+    {
+      "id": "s3_ruas",
+      "scene": 3,
+      "text": "invadiu as ruas",
+      "start": 35.746,
+      "end": 36.98
+    },
+    {
+      "id": "s3_telas",
+      "scene": 3,
+      "text": "e conquistou as telas.",
+      "start": 37.1,
+      "end": 38.476
+    },
+    {
+      "id": "s4_epoca",
+      "scene": 4,
+      "text": "Cada época trouxe uma novidade",
+      "start": 39.476,
+      "end": 41.445
+    },
+    {
+      "id": "s4_agora",
+      "scene": 4,
+      "text": "e agora eu tô aqui pra te ajudar a acelerar processos",
+      "start": 41.595,
+      "end": 44.687
+    },
+    {
+      "id": "s4_explorar",
+      "scene": 4,
+      "text": "e explorar novas possibilidades.",
+      "start": 44.787,
+      "end": 46.901
+    },
+    {
+      "id": "s5_automatica",
+      "scene": 5,
+      "text": "E, por mais automática que eu seja,",
+      "start": 48.001,
+      "end": 50.14
+    },
+    {
+      "id": "s5_ideia",
+      "scene": 5,
+      "text": "ainda preciso de alguém que pense na ideia",
+      "start": 50.39,
+      "end": 52.705
+    },
+    {
+      "id": "s5_sentido",
+      "scene": 5,
+      "text": "e traga sentido pra isso tudo.",
+      "start": 53.455,
+      "end": 55.394
+    },
+    {
+      "id": "s6_cultura",
+      "scene": 6,
+      "text": "Porque a cultura evolui e a propaganda também.",
+      "start": 58.994,
+      "end": 61.47
+    },
+    {
+      "id": "s7_feito",
+      "scene": 7,
+      "text": "Feito por IA,",
+      "start": 66.57,
+      "end": 67.636
+    },
+    {
+      "id": "s7_criado",
+      "scene": 7,
+      "text": "criado por humanos.",
+      "start": 67.986,
+      "end": 69.203
+    }
+  ]
+}

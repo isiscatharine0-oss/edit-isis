@@ -1,0 +1,7 @@
+node_modules/
+out/
+raw/
+public/media/
+public/brand/*
+!public/brand/LEIA-ME.txt
+.remotion/

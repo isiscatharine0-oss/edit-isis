@@ -1,0 +1,1 @@
+Coloque aqui a logomarca ORIGINAL da Mercado Comunicação (PNG transparente ou SVG) e defina LOGO.file em src/config/media.ts.
