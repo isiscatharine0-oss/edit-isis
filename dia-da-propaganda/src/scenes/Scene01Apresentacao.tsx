@@ -17,10 +17,10 @@ export const Scene01Apresentacao: React.FC = () => {
   const ideias = cue('s1_ideias', 'start', -0.08);
   return (
     <>
-      <LineIcon name="card" x={236} y={500} frame={f} at={card} out={texto + 4} />
-      <LineIcon name="texto" x={846} y={540} frame={f} at={texto} out={video + 4} />
-      <LineIcon name="video" x={840} y={1262} frame={f} at={video} out={ideias + 4} />
-      <LineIcon name="ideias" x={238} y={1250} frame={f} at={ideias} out={cue('s1_ideias', 'end', 0.45)} />
+      <LineIcon name="card" x={236} y={470} frame={f} at={card} out={texto + 4} />
+      <LineIcon name="texto" x={846} y={500} frame={f} at={texto} out={video + 4} />
+      <LineIcon name="video" x={840} y={1185} frame={f} at={video} out={ideias + 4} />
+      <LineIcon name="ideias" x={238} y={1175} frame={f} at={ideias} out={cue('s1_ideias', 'end', 0.45)} />
     </>
   );
 };

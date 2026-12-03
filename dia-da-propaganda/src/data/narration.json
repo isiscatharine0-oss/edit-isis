@@ -1,7 +1,7 @@
 {
   "source": "audio/narracao-guia.wav",
   "isGuide": true,
-  "duration": 69.203,
+  "duration": 66.403,
   "segments": [
     {
       "id": "s1_oi",
@@ -168,15 +168,15 @@
       "id": "s7_feito",
       "scene": 7,
       "text": "Feito por IA,",
-      "start": 66.57,
-      "end": 67.636
+      "start": 63.77,
+      "end": 64.836
     },
     {
       "id": "s7_criado",
       "scene": 7,
       "text": "criado por humanos.",
-      "start": 67.986,
-      "end": 69.203
+      "start": 65.186,
+      "end": 66.403
     }
   ]
 }

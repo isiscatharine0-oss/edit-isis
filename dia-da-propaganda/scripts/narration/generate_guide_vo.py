@@ -42,7 +42,7 @@ SEGMENTS = [
   ('s5_automatica',5, 'E, por mais automática que eu seja,', 0.25),
   ('s5_ideia',     5, 'ainda preciso de alguém que pense na ideia', 0.75),
   ('s5_sentido',   5, 'e traga sentido pra isso tudo.', 3.60),  # zoom out + match cut
-  ('s6_cultura',   6, 'Porque a cultura evolui e a propaganda também.', 5.10),  # cena humana + fade
+  ('s6_cultura',   6, 'Porque a cultura evolui e a propaganda também.', 2.30),  # cena humana (curta) + fade
   ('s7_feito',     7, 'Feito por IA,', 0.35),
   ('s7_criado',    7, 'criado por humanos.', 0.0),
 ]

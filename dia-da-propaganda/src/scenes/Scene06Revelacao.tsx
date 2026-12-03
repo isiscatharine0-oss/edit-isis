@@ -25,13 +25,15 @@ const ZOOM = {from: T.zoomOutStart, to: T.cut};
 /** a gravação entra 6 frames antes do corte (cruzamento) */
 export const VIDEO_START = T.cut - 6;
 const AT_CUT = T.cut - VIDEO_START;
+/** índice do rastreamento = frame da gravação original */
+const SRC0 = Math.round(HUMAN.in * 30);
 
 /** transformação da "câmera" sobre a interface digital (aplicada ao palco inteiro) */
 export const stageCamera = (f: number) => {
   if (f < ZOOM.from) return {transform: 'none', origin: '0 0', opacity: 1};
   const s0 = sphereAt(ZOOM.from);
   const S = {x: s0.x, y: s0.y};
-  const t0 = trk(AT_CUT);
+  const t0 = trk(SRC0 + AT_CUT);
   const baseSize = sphereAt(ZOOM.to).size;
   const kEnd = (t0[2] * 2) / baseSize;
   const u = prog(f, ZOOM.from, ZOOM.to, EASE.inOut);
@@ -44,7 +46,7 @@ export const stageCamera = (f: number) => {
   let dy = 0;
   let kr = 1;
   if (i > AT_CUT) {
-    const ti = trk(i);
+    const ti = trk(SRC0 + i);
     dx = ti[0] - t0[0];
     dy = ti[1] - t0[1];
     kr = ti[2] / t0[2];

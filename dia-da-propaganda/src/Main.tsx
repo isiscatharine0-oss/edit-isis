@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
 import {SphereLayer} from './components/SphereLayer';
+import {Subtitles} from './components/Subtitles';
 import {COLORS} from './config/theme';
 import {SCENES, T} from './config/timeline';
 import {loadFonts} from './lib/fonts';
@@ -42,6 +43,7 @@ export const Main: React.FC = () => (
     </Sequence>
     <Scene06Revelacao />
     <Scene07Encerramento />
+    <Subtitles />
     <SoundDesign />
   </AbsoluteFill>
 );

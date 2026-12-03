@@ -10,7 +10,7 @@ import {voiceLevel} from '../lib/voice';
 export const ARCHIVE = {
   sphereY: 330,
   sphereSize: 150,
-  exploreScale: 0.8, // expansão em "explorar novas possibilidades"
+  exploreScale: 0.75, // expansão em "explorar novas possibilidades"
   exploreOrigin: {x: 540, y: 900},
 };
 
@@ -20,8 +20,11 @@ export const ARCHIVE = {
  */
 export const archiveCam = (f: number) => ({
   off: keys(f, [
-    [cue('s3_ruas', 'start', -0.15), 230],
-    [cue('s3_ruas', 'start', 0.75), 100],
+    [cue('s3_ruas', 'start', -0.15), 210],
+    [cue('s3_ruas', 'start', 0.75), 80],
+    // expansão: sobe para liberar a faixa de legenda
+    [cue('s4_explorar', 'start', -0.1), 80],
+    [cue('s4_explorar', 'start', 1.1), -10],
   ]),
   scale: keys(f, [
     [cue('s4_explorar', 'start', -0.1), 1],
@@ -34,7 +37,7 @@ const archiveSphereY = (f: number) => {
   return ARCHIVE.exploreOrigin.y + (ARCHIVE.sphereY - ARCHIVE.exploreOrigin.y) * c.scale + c.off;
 };
 
-const HOME = {x: 540, y: 880, size: 540};
+const HOME = {x: 540, y: 820, size: 540};
 const LETTER = {x: 540, y: 660, size: 400}; // posição quando divide a tela com o lettering
 
 // velocidade do fluido interno (1 = repouso falante)

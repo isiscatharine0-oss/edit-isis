@@ -1,7 +1,7 @@
 # Mercado Comunicação · Dia da Propaganda
 ### "FEITO POR IA, CRIADO POR HUMANOS." (Remotion + React)
 
-Peça vertical 1080×1920 · 30 fps · ~73 s · H.264. A IA é a personagem e a narradora. A interface
+Peça vertical 1080×1920 · 30 fps · ~71 s · H.264 · legendas em todo o vídeo. A IA é a personagem e a narradora. A interface
 autoral da Mercado (fundo preto e esfera líquida) se expande no acervo de campanhas reais da
 agência, se recolhe e, por um *match cut*, revela a pessoa que conduz a criação.
 
@@ -48,6 +48,7 @@ src/
     media.ts          caminhos, trechos escolhidos de cada campanha, logomarca
     timeline.ts       tempos das cenas, calculados a partir da narração
     choreography.ts   atuação da esfera: posição, escala, energia, pulsos
+    subtitles.ts      legendas geradas da narração: divisão de frases, faixa, estilo
   data/
     narration.json         frases do roteiro com início/fim (s)
     voice-level.json       amplitude da voz por frame (a esfera reage a ela)
@@ -57,6 +58,7 @@ src/
     SphereLayer.tsx   personagem persistente das cenas 01–06
     KineticText.tsx   tipografia cinética com máscara
     LineIcons.tsx     card, documento, timeline e ideias em traço fino
+    Subtitles.tsx     legendas (texto oficial da narração, sincronizado)
     Wire.tsx          linhas e setas (com modo "onda sonora")
     CampaignFrame.tsx molduras: vídeo em reprodução, trocas por máscara, recolhimento
   scenes/
@@ -117,4 +119,11 @@ Todas as animações são determinísticas, calculadas a partir do frame.
   quadro a quadro (`screen-sphere-track.json`), com uma leve variação de luminosidade.
 - **Áudio das campanhas**: silenciado. O som ambiente da gravação real (teclado) entra baixo,
   sob a narração.
+- **Gravação real**: os 3 primeiros segundos foram cortados (`HUMAN.in = 3.0` em `media.ts`).
+  A entrada ainda pega o close da tela, então o match cut continua sobre a esfera real.
+- **Legendas**: em todo o vídeo, geradas do texto oficial da narração (acompanham a voz
+  definitiva quando os tempos forem atualizados). Ficam numa faixa entre y ≈ 1385 e 1490,
+  acima da interface do Reels; os layouts foram elevados para não colidir com ela. Na cena 07,
+  a legenda que repetiria o lettering "Feito por IA, criado por humanos." fica oculta. Para
+  exibi-la, use `hideWhereLetteringRepeats: false` em `subtitles.ts`.
 - **Área segura do Reels**: conteúdo entre y 250 e 1500 e entre x 90 e 990.

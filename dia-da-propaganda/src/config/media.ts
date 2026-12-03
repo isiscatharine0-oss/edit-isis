@@ -46,8 +46,10 @@ export const CLIPS = {
 // Gravação real da pessoa criando (cena 06)
 export const HUMAN = {
   src: staticFile('media/pessoa-criando.mp4'),
-  in: 0, // primeiro frame: close na tela com a esfera — ponto ideal para o match cut
-  duration: 8.2,
+  // corta os 3 primeiros segundos: entra ainda no close da tela (esfera visível até ~3,7 s),
+  // logo antes do recuo da câmera que revela a pessoa
+  in: 3.0,
+  duration: 5.2,
   // som ambiente (teclado) usado de forma pontual sob a narração
   ambienceVolume: 0.22,
 };
