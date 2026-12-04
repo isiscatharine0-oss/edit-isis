@@ -30,7 +30,7 @@ Em máquina sem GPU, `swangle` também funciona.
 |---|---|---|
 | `pessoa-criando.mp4` | gravação real (IMG_1592) | cena 06 |
 | `campanha-feira-cinematografica.mp4` | filme Feira de Santana (letterbox) | cena 03, acervo antigo |
-| `campanha-democratas-caiado.mp4` | filme de TV Democratas | cena 03, "televisão" |
+| `campanha-skol-micareta.mp4` | filme Skol / Micareta (IMG_1595) | cena 03, "televisão" |
 | `campanha-feira-cidade-trabalho.mp4` | filme "Cidade Trabalho" | cena 04, recentes |
 | `campanha-feira-segue-em-frente.mp4` | filme "A gente segue em frente" | cena 04, recentes |
 
@@ -110,8 +110,8 @@ Todas as animações são determinísticas, calculadas a partir do frame.
 ## Decisões de direção
 
 - **Antigas × recentes**: classificação pela linguagem e pelo contexto de cada peça
-  (Democratas/Caiado como "Senador" e o filme letterbox = antigas; "Cidade Trabalho" e
-  "A gente segue em frente" = recentes). Nenhuma data ou cliente aparece na tela. Se a agência
+  (Skol/Micareta, no lugar do filme Democratas a pedido da agência, e o filme letterbox =
+  antigas; "Cidade Trabalho" e "A gente segue em frente" = recentes). Nenhuma data ou cliente aparece na tela. Se a agência
   indicar outra ordem, ajuste `media.ts` e `Acervo.tsx`.
 - **Match cut**: a gravação abre em close na tela do notebook, onde há uma esfera de
   interface de voz em (531, 1092) px. O zoom out da interface é calculado em torno de um pivô

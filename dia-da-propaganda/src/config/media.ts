@@ -12,7 +12,7 @@ const v = (file: string) => staticFile(`media/${file}`);
 
 export const CAMPAIGNS = {
   feiraCinematografica: {file: v('antiga-feira-cinematografica.mp4'), aspect: 1206 / 546, era: 'antiga'},
-  democratas: {file: v('antiga-democratas.mp4'), aspect: 1142 / 660, era: 'antiga'},
+  skolMicareta: {file: v('antiga-skol-micareta.mp4'), aspect: 720 / 338, era: 'antiga'},
   feiraCidadeTrabalho: {file: v('recente-feira-cidade-trabalho.mp4'), aspect: 1206 / 648, era: 'recente'},
   feiraSegueEmFrente: {file: v('recente-feira-segue-em-frente.mp4'), aspect: 1206 / 670, era: 'recente'},
 } as const;
@@ -25,7 +25,7 @@ export const CLIPS = {
   // ACERVO (cena 03)
   cidadeAerea: clip('feiraCinematografica', 19.6, 'praça e balanços'),
   retratoPortao: clip('feiraCinematografica', 26.3, 'retrato no portão'),
-  tvDemocratas: clip('democratas', 2.1, 'filme de TV'),
+  tvSkol: clip('skolMicareta', 9.7, 'palco Skol com pirotecnia'),
   estudantesRua: clip('feiraCinematografica', 7.3, 'estudantes na rua'),
   estradaAerea: clip('feiraCinematografica', 37.6, 'aérea das ruas'),
   samba: clip('feiraCinematografica', 43.6, 'samba de roda'),

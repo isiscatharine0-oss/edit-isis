@@ -8,8 +8,9 @@ cd "$(dirname "$0")/.."
 OUT=public/media; mkdir -p "$OUT"
 ENC=(-c:v libx264 -preset medium -crf 15 -g 15 -pix_fmt yuv420p -movflags +faststart)
 # Ícone de mudo do player (círculo ~80px no canto inferior direito) removido com delogo.
-ffmpeg -y -v error -i raw/campanha-democratas-caiado.mp4 \
-  -vf "delogo=x=1078:y=546:w=92:h=90,crop=1142:660:64:0,fps=30,scale=1142:660" -an "${ENC[@]}" "$OUT/antiga-democratas.mp4"
+# Skol / Micareta: remove as faixas pretas do letterbox (área útil 720x338)
+ffmpeg -y -v error -i raw/campanha-skol-micareta.mp4 \
+  -vf "crop=720:338:0:34,fps=30" -an "${ENC[@]}" "$OUT/antiga-skol-micareta.mp4"
 ffmpeg -y -v error -i raw/campanha-feira-cinematografica.mp4 \
   -vf "delogo=x=1078:y=541:w=92:h=90,crop=1206:546:0:54,fps=30" -an "${ENC[@]}" "$OUT/antiga-feira-cinematografica.mp4"
 ffmpeg -y -v error -i raw/campanha-feira-cidade-trabalho.mp4 \

@@ -51,7 +51,7 @@ const PROGRAM: Record<'hero' | 'r2L' | 'r2R' | 'r3L' | 'r3R', {openAt: number; i
     items: [
       {clip: CLIPS.cidadeAerea, at: cue('s3_mas', 'start', 2.45)}, // "...transformar ideias em comunicação"
       {clip: CLIPS.retratoPortao, at: JORNAIS, dir: 'up'}, // jornais
-      {clip: CLIPS.tvDemocratas, at: TV, dir: 'left'}, // televisão
+      {clip: CLIPS.tvSkol, at: TV, dir: 'left'}, // televisão
       {clip: CLIPS.estudantesRua, at: RUAS, dir: 'up'}, // ruas
       {clip: CLIPS.samba, at: TELAS + sec(0.35), dir: 'right'}, // telas
       // CENA 04 — recentes
