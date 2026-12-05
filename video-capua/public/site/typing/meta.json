@@ -1,0 +1,172 @@
+{
+ "entY": 2142.4375,
+ "entrada": [],
+ "form": [
+  "n",
+  "n",
+  "n",
+  "n",
+  "n",
+  "n",
+  "n",
+  "n",
+  "n",
+  "n",
+  "n"
+ ],
+ "fields": [
+  {
+   "tag": "A",
+   "type": "",
+   "t": "Ver todas as opções",
+   "x": 48,
+   "y": 2888.203125,
+   "w": 175.328125,
+   "h": 49.25
+  },
+  {
+   "tag": "A",
+   "type": "",
+   "t": "Quero essa no WhatsApp",
+   "x": 48,
+   "y": 2946.453125,
+   "w": 207.09375,
+   "h": 49.25
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "ph": "Seu nome",
+   "t": "",
+   "x": 48,
+   "y": 3162.328125,
+   "w": 294,
+   "h": 52.34375
+  },
+  {
+   "tag": "INPUT",
+   "type": "tel",
+   "ph": "WhatsApp com DDD",
+   "t": "",
+   "x": 48,
+   "y": 3224.671875,
+   "w": 294,
+   "h": 52.34375
+  },
+  {
+   "tag": "INPUT",
+   "type": "hidden",
+   "ph": "",
+   "t": "",
+   "x": 0,
+   "y": 2491,
+   "w": 0,
+   "h": 0
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "ph": "",
+   "t": "",
+   "x": -9999,
+   "y": 3277.015625,
+   "w": 390,
+   "h": 52.34375
+  },
+  {
+   "tag": "INPUT",
+   "type": "checkbox",
+   "ph": "",
+   "t": "",
+   "x": 52,
+   "y": 3290.015625,
+   "w": 13,
+   "h": 13
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "t": "Receber no WhatsApp",
+   "x": 48,
+   "y": 3357.4375,
+   "w": 207.65625,
+   "h": 49
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "t": "Não é o que procura? Me avise quando che",
+   "x": 48,
+   "y": 3428.4375,
+   "w": 294,
+   "h": 43.375
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "ph": "Seu nome",
+   "t": "",
+   "x": 0,
+   "y": 2491,
+   "w": 0,
+   "h": 0
+  },
+  {
+   "tag": "INPUT",
+   "type": "tel",
+   "ph": "WhatsApp com DDD",
+   "t": "",
+   "x": 0,
+   "y": 2491,
+   "w": 0,
+   "h": 0
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "ph": "Crédito que você procura (opcional)",
+   "t": "",
+   "x": 0,
+   "y": 2491,
+   "w": 0,
+   "h": 0
+  },
+  {
+   "tag": "INPUT",
+   "type": "text",
+   "ph": "",
+   "t": "",
+   "x": 0,
+   "y": 2491,
+   "w": 0,
+   "h": 0
+  },
+  {
+   "tag": "INPUT",
+   "type": "checkbox",
+   "ph": "",
+   "t": "",
+   "x": 0,
+   "y": 2491,
+   "w": 0,
+   "h": 0
+  },
+  {
+   "tag": "BUTTON",
+   "type": "submit",
+   "t": "Quero ser avisado",
+   "x": 0,
+   "y": 2491,
+   "w": 0,
+   "h": 0
+  }
+ ],
+ "formClip": {
+  "x": 20,
+  "y": 3152,
+  "width": 350,
+  "height": 205
+ },
+ "formFrames": 26,
+ "phoneValue": "75900000000"
+}
