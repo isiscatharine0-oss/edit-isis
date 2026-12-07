@@ -25,9 +25,9 @@ export const SCENES: SceneDef[] = [
   { id: 'tradicional', start: cena('tradicional').inicio, C: TraditionalConsortiumTimeline, wipe: C.red },
   { id: 'comparacao', start: cena('comparacao').inicio, C: ContemplatedCreditComparison, wipe: C.red },
   { id: 'aquisicao', start: cena('aquisicao').inicio, C: AcquisitionSteps, wipe: C.graphite },
-  { id: 'site', start: W('site', 'olha') - 0.45, C: WebsiteNavigation, wipe: C.graphite },
+  { id: 'site', start: W('site', 'olha') - 0.35, C: WebsiteNavigation, wipe: C.graphite },
   { id: 'cartas', start: CARTAS_START, C: AvailableCreditCards, wipe: C.red },
-  { id: 'cta', start: cena('cta').inicio - 0.35, C: CallToAction, wipe: C.graphite },
+  { id: 'cta', start: cena('cta').inicio - 0.1, C: CallToAction, wipe: C.graphite },
 ];
 
 const CUES = [...hookCues, ...introCues, ...exemploCues, ...tradicionalCues, ...comparacaoCues, ...aquisicaoCues, ...siteCues, ...cartasCues, ...ctaCues];

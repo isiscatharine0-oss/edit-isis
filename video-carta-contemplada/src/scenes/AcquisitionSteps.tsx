@@ -22,7 +22,7 @@ const PASSOS = [
 ];
 const TOP = 330;
 const STEP_H = 205;
-const tFlow = tBem - 0.2;
+const tFlow = W('aquisicao', 'comprar') - 0.3;
 
 export const aquisicaoCues: Cue[] = [
   { t: tPratica - 0.2, s: 'whoosh-curto', v: 0.35 },

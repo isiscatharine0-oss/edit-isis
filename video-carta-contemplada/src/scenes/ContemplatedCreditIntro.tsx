@@ -26,13 +26,14 @@ export const introCues: Cue[] = [
   ...PERGUNTAS.map((p) => ({ t: p.at, s: 'clique' as const, v: 0.55 })),
   { t: tCarta - 1.55, s: 'riser', v: 0.4 },
   { t: tCarta, s: 'bass-hit', v: 0.75 },
-  { t: tCont + 0.55, s: 'documento', v: 0.4 },
+  { t: tCont + 0.2, s: 'documento', v: 0.4 },
+  { t: tCont + 0.6, s: 'clique', v: 0.5 },
 ];
 
 export const ContemplatedCreditIntro: React.FC<{ t: number }> = ({ t }) => {
   const sai1 = tMas - 0.25;
   const junta = prog(t, tCarta - 0.35, tCarta, EASE); // perguntas convergem
-  const doc = prog(t, tCont + 0.5, tCont + 1.1, EASE_OUT);
+  const doc = prog(t, tCont + 0.2, tCont + 0.7, EASE_OUT);
   const shake = t > tCarta && t < tCarta + 0.25 ? Math.sin((t - tCarta) * 90) * 10 * (1 - (t - tCarta) / 0.25) : 0;
   return (
     <AbsoluteFill>
@@ -104,7 +105,7 @@ export const ContemplatedCreditIntro: React.FC<{ t: number }> = ({ t }) => {
           <div style={{ position: 'absolute', left: 60, top: 50, fontSize: 30, fontWeight: 700, letterSpacing: '0.18em', color: '#6b6d6a' }}>CARTA DE CRÉDITO</div>
           <div style={{ position: 'absolute', left: 60, top: 100, fontSize: 64, fontWeight: 900, color: C.graphite }}>CONSÓRCIO</div>
           {[0, 1, 2].map((i) => (
-            <div key={i} style={{ position: 'absolute', left: 60, top: 210 + i * 40, height: 14, width: [460, 380, 300][i] * prog(t, tCont + 0.7 + i * 0.12, tCont + 1.1 + i * 0.12, EASE_OUT), borderRadius: 7, background: C.silver }} />
+            <div key={i} style={{ position: 'absolute', left: 60, top: 210 + i * 40, height: 14, width: [460, 380, 300][i] * prog(t, tCont + 0.35 + i * 0.08, tCont + 0.65 + i * 0.08, EASE_OUT), borderRadius: 7, background: C.silver }} />
           ))}
           {/* selo de contemplação */}
           <div
@@ -121,8 +122,8 @@ export const ContemplatedCreditIntro: React.FC<{ t: number }> = ({ t }) => {
               color: C.red,
               fontSize: 36,
               fontWeight: 900,
-              transform: `rotate(-6deg) scale(${lerp(1.8, 1, prog(t, tCont + 1.0, tCont + 1.3, EASE_OUT))})`,
-              opacity: prog(t, tCont + 1.0, tCont + 1.15),
+              transform: `rotate(-6deg) scale(${lerp(1.8, 1, prog(t, tCont + 0.6, tCont + 0.85, EASE_OUT))})`,
+              opacity: prog(t, tCont + 0.6, tCont + 0.72),
             }}
           >
             <IcoCheck s={40} cor={C.red} sw={3.4} /> CONTEMPLADA

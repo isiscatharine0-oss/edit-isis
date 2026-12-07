@@ -13,7 +13,7 @@ const tSem = W('hook', 'sem');
 const tNem = W('hook', 'nem');
 const tSorteado = W('hook', 'sorteado');
 const tCons = W('hook', 'consórcio');
-const tJunta = tSem - 0.25; // objetos se reorganizam
+const tJunta = tSem - 0.08; // objetos se reorganizam
 
 export const hookCues: Cue[] = [
   { t: 0.12, s: 'impacto-suave', v: 0.55 },

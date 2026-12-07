@@ -1,30 +1,28 @@
-"""Gera a locução completa (copy aprovada, sem alterações) + timestamps de trechos e palavras.
+"""Locução PT-BR nativa com Piper TTS (voz "cadu", dataset CC0) + tempos exatos de cada palavra.
 
-Uso: python3 tools/locucao.py <pasta_modelos_kokoro> [voz] [velocidade]
+Uso: python3 tools/locucao.py <pasta_modelos_piper> [voz] [length_scale]
 Saídas:
   public/assets/audio/voiceover/locucao.wav
   data/timestamps.json   (cenas, trechos e palavras com início/fim em segundos)
 
-Motor: Kokoro TTS (kokoro-onnx, Apache-2.0), voz PT-BR, offline.
-Os trechos são sintetizados separadamente (pausas naturais em vírgulas e frases):
-o tempo de cada trecho é exato; o das palavras dentro do trecho é proporcional
-ao número de fonemas de cada palavra.
+Cada cena é sintetizada como texto corrido, com a pontuação original, para que a entonação
+(pergunta, exclamação, vírgulas) siga a copy. Os tempos das palavras vêm do alinhamento
+fonema→áudio do próprio modelo (não são estimados).
 """
 import json
-import re
 import sys
 
 import numpy as np
 import soundfile as sf
-from kokoro_onnx import Kokoro
+from piper import PiperVoice
+from piper.config import SynthesisConfig
 
 MOD = sys.argv[1]
-VOZ = sys.argv[2] if len(sys.argv) > 2 else "pm_alex"
-VEL = float(sys.argv[3]) if len(sys.argv) > 3 else 1.0
+VOZ = sys.argv[2] if len(sys.argv) > 2 else "cadu"
+LS = float(sys.argv[3]) if len(sys.argv) > 3 else 0.95
 OUT_WAV = "public/assets/audio/voiceover/locucao.wav"
 OUT_JSON = "data/timestamps.json"
 
-# Copy aprovada, dividida em trechos de fala (texto idêntico ao aprovado).
 CENAS = [
     ("hook", ["Como comprar seu carro, sua moto ou até mesmo um imóvel",
               "sem precisar financiar nem esperar ser sorteado em um consórcio?"]),
@@ -52,60 +50,78 @@ CENAS = [
              "ou fale com nossa equipe pelo Direct ou WhatsApp!"]),
 ]
 
-# Ajustes de pronúncia (apenas no áudio; legendas usam o texto original)
-FONEMAS = [("sˈɔɾəsj", "sˈɔɾsj"), ("wˈatz ˈap", "wˈatsap")]
-TROCA_TEXTO = [("Direct", "Dairéct")]
+# Ajustes de pronúncia (apenas no áudio; legendas usam o texto original). Mantêm a contagem de palavras.
+TROCA_TEXTO = [("Direct", "Dairéct"), ("WhatsApp", "Uatsápi")]
 
-PAUSA = {",": 0.16, ":": 0.32, "?": 0.42, "!": 0.40, ".": 0.40}
-PAUSA_CENA = 0.42
-INICIO = 0.15
-SR = 24000
+PAUSA_CENA = 0.38
+INICIO = 0.2
 
-k = Kokoro(f"{MOD}/kokoro-v1.0.onnx", f"{MOD}/voices-v1.0.bin")
+voice = PiperVoice.load(f"{MOD}/pt_BR-{VOZ}-medium.onnx", include_alignments=True)
+SR = voice.config.sample_rate
+CFG = SynthesisConfig(length_scale=LS, noise_scale=0.5, noise_w_scale=0.5)
 
 
-def fonemizar(txt):
+def sintetiza(texto):
+    """Retorna (áudio float32, lista de (início, fim) em amostras para cada palavra falada)."""
     for a, b in TROCA_TEXTO:
-        txt = txt.replace(a, b)
-    ph = k.tokenizer.phonemize(txt, "pt-br")
-    for a, b in FONEMAS:
-        ph = ph.replace(a, b)
-    return ph
-
-
-def peso(palavra):
-    p = re.sub(r"[^\wÀ-ÿ]", "", palavra)
-    if not p:
-        return 0.1
-    return max(1, len(fonemizar(p).replace(" ", "")))
+        texto = texto.replace(a, b)
+    partes, palavras, pos = [], [], 0
+    for ch in voice.synthesize(texto, syn_config=CFG, include_alignments=True):
+        aud = ch.audio_float_array.astype(np.float32)
+        al = ch.phoneme_alignments or []
+        cur = None
+        p = pos
+        for a in al:
+            n = int(a.num_samples)
+            ph = a.phoneme
+            if ph in ("^", "$", "_"):
+                if cur is not None:
+                    palavras.append(cur)
+                    cur = None
+            elif ph == " ":
+                if cur is not None:
+                    palavras.append(cur)
+                    cur = None
+            elif ph in ",.?!:;":
+                if cur is not None:
+                    cur[1] = p
+            else:
+                if cur is None:
+                    cur = [p, p + n]
+                else:
+                    cur[1] = p + n
+            p += n
+        if cur is not None:
+            palavras.append(cur)
+        partes.append(aud)
+        pos += len(aud)
+    return np.concatenate(partes), palavras
 
 
 audio = [np.zeros(int(INICIO * SR), dtype=np.float32)]
 t = INICIO
-saida = {"voz": VOZ, "velocidade": VEL, "cenas": []}
+saida = {"motor": "Piper TTS", "voz": f"pt_BR-{VOZ}-medium", "length_scale": LS, "cenas": []}
 for ci, (cid, trechos) in enumerate(CENAS):
+    texto = " ".join(trechos)
+    s, pw = sintetiza(texto)
+    # remove silêncio inicial/final do bloco
+    idx = np.where(np.abs(s) > 0.01)[0]
+    a0, a1 = max(0, idx[0] - int(0.03 * SR)), min(len(s), idx[-1] + int(0.12 * SR))
+    s = s[a0:a1]
+    palavras_txt = texto.split()
+    if len(pw) != len(palavras_txt):
+        raise SystemExit(f"{cid}: {len(pw)} palavras faladas x {len(palavras_txt)} no texto — revisar TROCA_TEXTO")
     cena = {"id": cid, "inicio": round(t, 3), "trechos": []}
+    k = 0
     for tr in trechos:
-        s, sr = k.create(fonemizar(tr), voice=VOZ, speed=VEL, lang="pt-br", is_phonemes=True)
-        assert sr == SR
-        idx = np.where(np.abs(s) > 0.008)[0]
-        s = s[max(0, idx[0] - int(0.02 * SR)): idx[-1] + int(0.06 * SR)].astype(np.float32)
-        d = len(s) / SR
-        palavras = tr.split()
-        pesos = [peso(p) for p in palavras]
-        tot = sum(pesos)
-        acc = t
         lista = []
-        for p, w in zip(palavras, pesos):
-            dur = d * w / tot
-            lista.append({"w": p, "s": round(acc, 3), "e": round(acc + dur, 3)})
-            acc += dur
-        cena["trechos"].append({"texto": tr, "s": round(t, 3), "e": round(t + d, 3), "palavras": lista})
-        audio.append(s)
-        t += d
-        pausa = PAUSA.get(tr.strip()[-1], 0.12)
-        audio.append(np.zeros(int(pausa * SR), dtype=np.float32))
-        t += pausa
+        for w in tr.split():
+            ws, we = pw[k]
+            lista.append({"w": w, "s": round(t + (ws - a0) / SR, 3), "e": round(t + (we - a0) / SR, 3)})
+            k += 1
+        cena["trechos"].append({"texto": tr, "s": lista[0]["s"], "e": lista[-1]["e"], "palavras": lista})
+    audio.append(s)
+    t += len(s) / SR
     if ci < len(CENAS) - 1:
         audio.append(np.zeros(int(PAUSA_CENA * SR), dtype=np.float32))
         t += PAUSA_CENA

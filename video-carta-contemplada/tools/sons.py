@@ -63,8 +63,8 @@ def put(sig, t0, g=1.0, pan=0.0, side=False):
 
 # Seções (s): intro curiosa / desenvolvimento / groove / ápice / final
 INTRO_END = 7.6
-BUILD_END = 24.5
-LIFT = 65.8
+BUILD_END = 21.7
+LIFT = 65.5
 END = DUR - 2.4
 
 # Progressão em Ré menor moderno: Dm9 – Bbmaj7 – Fadd9 – C6 (2 compassos cada)

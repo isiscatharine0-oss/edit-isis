@@ -3,7 +3,7 @@
 Vídeo vertical para Instagram (Reels / Stories), feito em Remotion.
 
 - **Arquivo final:** `out/carta-contemplada.mp4`
-- **Formato:** 1080×1920 (9:16), 30 fps, cerca de 84 s.
+- **Formato:** 1080×1920 (9:16), 30 fps, cerca de 76 s.
 - **Codificação:** H.264 yuv420p com áudio AAC, normalizado em -14 LUFS.
 
 ## Estrutura
@@ -59,8 +59,13 @@ Os valores mudam conforme a disponibilidade. Antes de cada nova publicação, co
 
 ## Licenças dos áudios e imagens
 
-- **Narração:** voz sintética gerada localmente com Kokoro TTS (modelo Kokoro-82M, licença Apache-2.0), voz `pm_alex`.
-  - Para trocar por uma locução profissional: substitua `locucao.wav` e rode `tools/locucao.py` (ou gere novo `timestamps.json`).
+- **Narração:** voz neural nativa em português do Brasil, gerada localmente com Piper TTS.
+  - Voz `pt_BR-cadu-medium`; os dados de treino da voz são CC0 (domínio público).
+  - Cada cena é falada como texto corrido, com a pontuação da copy, então a entonação segue vírgulas, perguntas e exclamações.
+  - Os tempos de cada palavra vêm do alinhamento do próprio modelo.
+  - Gerada com `python3 tools/locucao.py <pasta_modelos_piper> cadu 1.0`. Também existem as vozes `jeff` e `faber`; amostras em `out/amostras-vozes-cadu-faber-jeff.wav`.
+  - A primeira versão usava Kokoro TTS (`tools/locucao_kokoro.py`) e foi substituída por soar com sotaque estrangeiro.
+  - Para usar uma locução profissional gravada: substitua `locucao.wav` e gere um novo `data/timestamps.json`.
 - **Trilha e efeitos:** originais, sintetizados por código em `tools/sons.py`. Não usam samples de terceiros e podem ser usados comercialmente.
 - **Fonte:** Montserrat, SIL Open Font License.
 - **Logo, capturas e fotos de motos:** material da própria Cápua Consórcios.
