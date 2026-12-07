@@ -1,0 +1,23 @@
+{
+  "name": "capua-carta-contemplada",
+  "version": "1.0.0",
+  "private": true,
+  "description": "O que é uma carta contemplada? — vídeo vertical 9:16 da Cápua Consórcios em Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render CartaContemplada out/carta-contemplada-bruto.mp4 --codec=h264 --crf=17 --audio-codec=aac --audio-bitrate=256k --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/paths": "^4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.0",
+    "typescript": "5.6.3"
+  }
+}

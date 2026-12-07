@@ -1,0 +1,153 @@
+{
+ "coletado": "2026-12-07T22:41:50.939Z",
+ "urls": [
+  "https://capuaconsorcios.com.br/",
+  "https://capuaconsorcios.com.br/contempladas/"
+ ],
+ "menuItens": [
+  {
+   "t": "Cartas contempladas",
+   "x": 20,
+   "y": 76,
+   "w": 350,
+   "h": 51.34375
+  },
+  {
+   "t": "Motos",
+   "x": 20,
+   "y": 127.34375,
+   "w": 350,
+   "h": 51.34375
+  },
+  {
+   "t": "Consórcios",
+   "x": 20,
+   "y": 178.6875,
+   "w": 350,
+   "h": 51.34375
+  },
+  {
+   "t": "Como funciona",
+   "x": 20,
+   "y": 230.03125,
+   "w": 350,
+   "h": 51.34375
+  },
+  {
+   "t": "Resultados",
+   "x": 20,
+   "y": 281.375,
+   "w": 350,
+   "h": 51.34375
+  },
+  {
+   "t": "Entregas",
+   "x": 20,
+   "y": 332.71875,
+   "w": 350,
+   "h": 51.34375
+  },
+  {
+   "t": "Dúvidas",
+   "x": 20,
+   "y": 384.0625,
+   "w": 350,
+   "h": 51.34375
+  }
+ ],
+ "menuBtn": {
+  "x": 330,
+  "y": 13,
+  "w": 40,
+  "h": 42
+ },
+ "homeCards": [
+  {
+   "t": "CONTEMPLADA · CÓD. 1075 · VENC. DIA 20\nR$ 15.337\n\nEntrada R$ 8.734\n\n25x de R$ 467,00\n\nTenho interesse",
+   "x": 20,
+   "y": 3275.875,
+   "w": 350,
+   "h": 224.34375
+  },
+  {
+   "t": "CONTEMPLADA · CÓD. 1081 · VENC. DIA 20\nR$ 20.187\n\nEntrada R$ 11.080\n\n29x de R$ 540,00\n\nTenho interesse",
+   "x": 20,
+   "y": 3516.21875,
+   "w": 350,
+   "h": 224.34375
+  },
+  {
+   "t": "CONTEMPLADA · CÓD. 1205 · VENC. DIA 12\nR$ 21.877\n\nEntrada R$ 10.600\n\n47x de R$ 452,00\n\nTenho interesse",
+   "x": 20,
+   "y": 3756.5625,
+   "w": 350,
+   "h": 224.34375
+  },
+  {
+   "t": "CONTEMPLADA · CÓD. 1089 · VENC. DIA 20\nR$ 29.424\n\nEntrada R$ 17.828\n\n14x de R$ 889,00\n\nTenho interesse",
+   "x": 20,
+   "y": 3996.90625,
+   "w": 350,
+   "h": 224.34375
+  },
+  {
+   "t": "CONTEMPLADA · CÓD. 1221 · VENC. DIA 20\nR$ 38.880\n\nEntrada R$ 18.500\n\n45x de R$ 717,00\n\nTenho interesse",
+   "x": 20,
+   "y": 4237.25,
+   "w": 350,
+   "h": 224.34375
+  },
+  {
+   "t": "CONTEMPLADA · CÓD. 1095 · VENC. DIA 20\nR$ 78.469\n\nEntrada R$ 45.994\n\n19x de R$ 2.147,00\n\nTenho interesse",
+   "x": 20,
+   "y": 4477.59375,
+   "w": 350,
+   "h": 224.34375
+  }
+ ],
+ "abas": [
+  {
+   "t": "BUSCAR JUNÇÕES",
+   "x": 16,
+   "y": 285.078125,
+   "w": 122.78125,
+   "h": 44.75
+  },
+  {
+   "t": "CARTAS CONTEMPLADAS",
+   "x": 142.78125,
+   "y": 285.078125,
+   "w": 159.75,
+   "h": 44.75
+  },
+  {
+   "t": "PRÉ-CONTEMPLADAS",
+   "x": 306.53125,
+   "y": 285.078125,
+   "w": 140.109375,
+   "h": 44.75
+  },
+  {
+   "t": "CARTA + MOTO",
+   "x": 450.640625,
+   "y": 285.078125,
+   "w": 103.484375,
+   "h": 44.75
+  }
+ ],
+ "carta": null,
+ "linhaTabela": {
+  "texto": "\t1243\tR$ 31.096,00\tR$ 15.000,00\t48,24%\t56x\tR$ 520,00\tdia 20\tR$ 29.120,00\tCONTEMPLADA\tYamaha",
+  "x": 13,
+  "y": 1814.578125,
+  "w": 955.921875,
+  "h": 40.296875
+ },
+ "cabecalhoTabela": {
+  "texto": "SEL.\tCÓDIGO\tCRÉDITO ▲\tENTRADA\tENTRADA %\tPRAZO\tPARCELA\tVENC.\tSALDO DEV.\tTIPO\tADM.\n",
+  "x": 13,
+  "y": 651.828125,
+  "w": 955.921875,
+  "h": 34.4375
+ }
+}
