@@ -1,0 +1,13 @@
+{
+ "cenas": [
+  {
+   "id": "c01",
+   "imagens": [
+    "00",
+    "01"
+   ],
+   "fala": "Fala, time Cápua! Tudo bem com vocês? Eu tenho uma novidade muito importante para compartilhar. A partir do dia dezesseis de dezembro, teremos uma nova jornada de trabalho aqui na Cápua!",
+   "fala_pronuncia": "Fala, táime Cápua! Tudo bem com vocês? Eu tenho uma novidade muito importante para compartilhar. A partir do dia dezesseis de dezembro, teremos uma nova jornada de trabalho aqui na Cápua!"
+  }
+ ]
+}
