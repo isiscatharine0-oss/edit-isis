@@ -5,6 +5,7 @@ import { W } from '../data';
 import { K, Phone, PHONE_H, PHONE_W, SW } from '../components/Phone';
 import { BrowserBar, Highlight, Shot, Tap, URL, WEB_TOP } from '../components/Site';
 import { RedBg } from '../components/Motion';
+import { Mascote } from '../components/BrandAssets';
 import type { Cue } from '../components/SoundEffects';
 import CAP from '../../data/captura-site.json';
 import CARTA from '../../data/captura-carta.json';
@@ -148,6 +149,8 @@ export const WebsiteNavigation: React.FC<{ t: number }> = ({ t }) => {
           </Phone>
         </div>
       </div>
+      {/* mascote apresenta o site no "Olha só!" */}
+      <Mascote t={t} at={S - 0.15} out={tSite + 0.15} w={330} style={{ left: -6, top: 1010 }} />
       {/* valores saltando da tela */}
       {PAINEIS.map((p, i) => {
         const a = prog(t, p.at, p.at + 0.4, EASE_OUT);

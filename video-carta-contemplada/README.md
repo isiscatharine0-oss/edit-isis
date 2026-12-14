@@ -31,7 +31,7 @@ Vídeo vertical para Instagram (Reels / Stories), feito em Remotion.
 npm install
 npm run studio          # pré-visualização
 npm run render          # gera out/carta-contemplada-bruto.mp4
-ffmpeg -i out/carta-contemplada-bruto.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:a aac -b:a 256k out/carta-contemplada.mp4
+./tools/finaliza.sh     # render + yuv420p + loudnorm em 2 passadas → out/carta-contemplada.mp4
 ```
 
 ## Fontes e data da coleta
@@ -69,6 +69,7 @@ Os valores mudam conforme a disponibilidade. Antes de cada nova publicação, co
 - **Trilha e efeitos:** originais, sintetizados por código em `tools/sons.py`. Não usam samples de terceiros e podem ser usados comercialmente.
 - **Fonte:** Montserrat, SIL Open Font License.
 - **Logo, capturas e fotos de motos:** material da própria Cápua Consórcios.
+- **Mascote:** arquivo oficial enviado pela Cápua (`public/assets/brand/mascote.png`). Só foi recortado na área transparente, sem nenhuma alteração. Aparece como apresentador no "Olha só!" (site) e na tela final.
 - **Carro e imóvel:** ilustrações vetoriais feitas para o vídeo (`BrandAssets.tsx`).
   - Não foi possível obter fotos licenciadas, porque o acesso a bancos de imagem foi bloqueado neste ambiente.
   - Para usar fotos reais, coloque PNGs recortados em `public/assets/images/` e preencha `FOTOS` em `src/components/BrandAssets.tsx`.

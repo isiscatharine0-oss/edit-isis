@@ -194,3 +194,45 @@ export const IcoWhats: React.FC<IP> = (p) => (
     <path d="M9 8.6c0 3.4 2.9 6.4 6.4 6.4l.9-1.6-2-1-.9.9c-1-.4-2.2-1.6-2.6-2.6l.9-.9-1-2z" />
   </Ico>
 );
+
+/**
+ * Mascote oficial da Cápua (arquivo enviado pela marca, sem alterações — só escala e movimento).
+ * Entra com mola, "respira" levemente enquanto está em cena e sai deslizando.
+ */
+export const MASCOTE_RATIO = 1433 / 1011;
+export const Mascote: React.FC<{ t: number; at: number; out?: number; w: number; from?: 'left' | 'bottom'; style?: React.CSSProperties }> = ({
+  t,
+  at,
+  out = 1e9,
+  w,
+  from = 'left',
+  style,
+}) => {
+  const d = t - at;
+  if (d < 0 || t > out + 0.5) return null;
+  // easeOutBack (mola com leve overshoot)
+  const x = Math.min(1, d / 0.55);
+  const c = 1.6;
+  const back = 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2);
+  const sai = Math.min(1, Math.max(0, (t - out) / 0.45));
+  const saiE = sai * sai;
+  const bob = Math.sin(d * 2.6) * 6;
+  const tilt = Math.sin(d * 1.9) * 1.6;
+  const off = from === 'left' ? `translateX(${(1 - back) * -w * 1.1 - saiE * w * 1.3}px)` : `translateY(${(1 - back) * w * 1.2 + saiE * w * 1.4}px)`;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        width: w,
+        height: w * MASCOTE_RATIO,
+        transform: `${off} translateY(${bob}px) rotate(${tilt}deg)`,
+        transformOrigin: '50% 100%',
+        filter: 'drop-shadow(0 28px 36px rgba(0,0,0,.35))',
+        zIndex: 30,
+        ...style,
+      }}
+    >
+      <Img src={staticFile('assets/brand/mascote.png')} style={{ width: w, height: w * MASCOTE_RATIO }} />
+    </div>
+  );
+};

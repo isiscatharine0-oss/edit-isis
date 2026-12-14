@@ -2,7 +2,7 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { C, EASE_OUT, FONT, lerp, prog } from '../theme';
 import { W, FIM_NARRACAO } from '../data';
-import { IcoDirect, IcoGlobo, IcoWhats, LogoPlate } from '../components/BrandAssets';
+import { IcoDirect, IcoGlobo, IcoWhats, LogoPlate, Mascote } from '../components/BrandAssets';
 import { Phone } from '../components/Phone';
 import { BrowserBar, Shot, URL } from '../components/Site';
 import { RedBg, Rise } from '../components/Motion';
@@ -15,6 +15,7 @@ const tDirect = W('cta', 'direct');
 const tWhats = W('cta', 'whatsapp');
 const tFale = W('cta', 'fale');
 const tLogo = FIM_NARRACAO - 0.2;
+const tSwap = FIM_NARRACAO - 0.45; // celular sai, mascote entra para a tela final
 
 const CTAS = [
   { a: 'ACESSE O SITE', b: 'LINK NA BIO', ico: IcoGlobo, at: tAcesse - 0.1 },
@@ -27,10 +28,11 @@ export const ctaCues: Cue[] = [
   { t: tQuer, s: 'impacto-suave', v: 0.45 },
   ...CTAS.map((c) => ({ t: c.at, s: 'pop' as const, v: 0.45 })),
   { t: tLogo, s: 'assinatura', v: 0.6 },
+  { t: tSwap, s: 'whoosh-curto', v: 0.35 },
 ];
 
 export const CallToAction: React.FC<{ t: number }> = ({ t }) => {
-  const ph = prog(t, tQuer - 0.2, tQuer + 0.5, EASE_OUT);
+  const ph = prog(t, tQuer - 0.2, tQuer + 0.5, EASE_OUT) - prog(t, tSwap - 0.1, tSwap + 0.3);
   const S = 0.48;
   return (
     <AbsoluteFill>
@@ -57,6 +59,8 @@ export const CallToAction: React.FC<{ t: number }> = ({ t }) => {
           <BrowserBar url={URL} />
         </Phone>
       </div>
+      {/* mascote oficial apresentando os canais na tela final */}
+      <Mascote t={t} at={tSwap} w={370} style={{ left: 20, top: 650 }} />
       {/* CTAs */}
       {CTAS.map((c, i) => {
         const a = prog(t, c.at, c.at + 0.4, EASE_OUT);
