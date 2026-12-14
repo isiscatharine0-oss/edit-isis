@@ -70,6 +70,8 @@ class Rig:
         if cfg.get("braco"):
             bc = cfg["braco"]
             m = poly_mask(img.shape, bc["poly"]) & mask
+            if bc.get("sem_vermelho_x_menor"):
+                m &= ~(vermelho & (np.arange(W)[None, :] < bc["sem_vermelho_x_menor"]))
             if bc.get("vermelho_e_cabeca_acima"):
                 m &= ~(vermelho & (np.arange(H)[:, None] < bc["vermelho_e_cabeca_acima"]))
             self.braco = {"m": m, "pivo": bc["pivo"]}
@@ -184,7 +186,7 @@ class Rig:
         self.base = base
 
     # --------- rosto ---------
-    def rosto(self, abre, larg, palp, olhar, sobr_dy, sobr_rot):
+    def rosto(self, abre, larg, palp, olhar, sobr_dy, sobr_rot, palp_dir=0.0):
         """Devolve a imagem da cabeça com o rosto no estado pedido (na posição original)."""
         img = self.img.copy()
         if self.cab_fill is not None:
@@ -209,8 +211,9 @@ class Rig:
             img = np.where(sel[..., None], (warped * a + img * (1 - a)).astype(np.uint8), img)
 
         # olhos: pupilas (olhar) e pálpebras
-        for o in self.olhos:
+        for io, o in enumerate(self.olhos):
             m, it, pm = o["m"], o["int"], o["pup"]
+            palp_o = max(palp, palp_dir) if io == 1 else palp
             img[it] = self.esclera[it]
             dx, dy = olhar
             M = np.float32([[1, 0, dx], [0, 1, dy]])
@@ -218,7 +221,8 @@ class Rig:
             pmw = cv2.warpAffine(pm.astype(np.float32), M, (W, H)) > 0.5
             sel = pmw & it
             img[sel] = pw[sel]
-            if palp > 0.02:
+            if palp_o > 0.02:
+                palp = palp_o
                 cx, cy, rx, ry = o["c"]
                 yy = np.arange(H)[:, None]
                 xx = np.arange(W)[None, :]
@@ -251,7 +255,7 @@ class Rig:
     def quadro(self, st):
         """st: dict com abre, larg, palp, olhar(dx,dy), sobr_dy, sobr_rot, cab_rot, cab_dy, braco_rot."""
         H, W = self.img.shape[:2]
-        face = self.rosto(st["abre"], st["larg"], st["palp"], st["olhar"], st["sobr_dy"], st["sobr_rot"])
+        face = self.rosto(st["abre"], st["larg"], st["palp"], st["olhar"], st["sobr_dy"], st["sobr_rot"], st.get("palp_dir", 0.0))
         out = self.base.copy().astype(np.float32)
         # cabeça
         px, py = self.pivo

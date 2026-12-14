@@ -155,6 +155,10 @@ def renderiza(nome, pl):
         if isinstance(olhar, (int, float)):
             olhar = [olhar, 0]
         braco = interp(pl.get("braco"), t, 0.0)
+        for tq in pl.get("toques", []):
+            d = t - tq
+            if -0.15 < d < 0.45:
+                braco += pl.get("toque_amp", -7) * math.exp(-((d - 0.08) / 0.13) ** 2)
         for a, b in pl.get("aceno", []):
             if a <= t <= b:
                 env = min(1, (t - a) / 0.25, (b - t) / 0.25)
@@ -163,6 +167,7 @@ def renderiza(nome, pl):
             "abre": float(ab[i]),
             "larg": float(lg[i]),
             "palp": palpebra(t, blinks),
+            "palp_dir": palpebra(t, pl.get("piscadela", [])),
             "olhar": (float(olhar[0]), float(olhar[1])),
             "sobr_dy": float(interp(pl.get("sobr"), t, 0.0)) + sob_s,
             "sobr_rot": float(interp(pl.get("sobr_rot"), t, 0.0)),

@@ -2,12 +2,234 @@
  "cenas": [
   {
    "id": "c01",
-   "imagens": [
-    "00",
-    "01"
-   ],
+   "img": "01",
    "fala": "Fala, time Cápua! Tudo bem com vocês? Eu tenho uma novidade muito importante para compartilhar. A partir do dia dezesseis de dezembro, teremos uma nova jornada de trabalho aqui na Cápua!",
-   "fala_pronuncia": "Fala, táime Cápua! Tudo bem com vocês? Eu tenho uma novidade muito importante para compartilhar. A partir do dia dezesseis de dezembro, teremos uma nova jornada de trabalho aqui na Cápua!"
+   "fala_pronuncia": "Fala, time Cápuua! Tudo bem com vocês? Eu tenho uma novidade muito importante para compartilhar. A partir do dia dezesseis de dezembro, teremos uma nova jornada de trabalho aqui na Cápuua!"
+  },
+  {
+   "id": "c02",
+   "img": "02",
+   "fala": "A nossa jornada passa a funcionar na escala cinco por dois, com quarenta e duas horas semanais. Isso significa cinco dias de trabalho e dois dias de folga por semana. Agora, vem comigo conferir como ficaram os horários de cada um!",
+   "fala_pronuncia": "A nossa jornada passa a funcionar na escala cinco por dois, com quarenta e duas horas semanais. Isso significa cinco dias de trabalho e dois dias de folga por semana. Agora, vem comigo conferir como ficaram os horários de cada um!"
+  },
+  {
+   "id": "c03",
+   "img": "03",
+   "fala": "Vamos começar pelo nosso time de vendas! Thierry, você trabalha de segunda a sexta, das oito ao meio-dia e das treze às dezessete horas e vinte e quatro minutos.",
+   "fala_pronuncia": "Vamos começar pelo nosso time de vendas! Tiérri, você trabalha de segunda a sexta, das oito ao meio-dia e das treze às dezessete horas e vinte e quatro minutos.",
+   "painel": {
+    "setor": "VENDAS",
+    "nome": "THIERRY",
+    "dias": "Segunda a sexta",
+    "p1": "08h às 12h",
+    "p2": "13h às 17h24",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c04",
+   "img": "04",
+   "fala": "Tainá, seu horário será de segunda a sexta, das nove às treze horas e das quatorze às dezoito horas e vinte e quatro minutos.",
+   "fala_pronuncia": "Tainá, seu horário será de segunda a sexta, das nove às treze horas e das quatorze às dezoito horas e vinte e quatro minutos.",
+   "painel": {
+    "setor": "VENDAS",
+    "nome": "TAINÁ",
+    "dias": "Segunda a sexta",
+    "p1": "09h às 13h",
+    "p2": "14h às 18h24",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c05",
+   "img": "03",
+   "fala": "Diego, você trabalha de segunda a sexta, das nove horas e trinta e seis minutos às quatorze horas e das quinze às dezenove horas.",
+   "fala_pronuncia": "Diego, você trabalha de segunda a sexta, das nove horas e trinta e seis minutos às quatorze horas e das quinze às dezenove horas.",
+   "painel": {
+    "setor": "VENDAS",
+    "nome": "DIEGO",
+    "dias": "Segunda a sexta",
+    "p1": "09h36 às 14h",
+    "p2": "15h às 19h",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c06",
+   "img": "04",
+   "fala": "Jorge, de terça a sexta, seu horário será das oito ao meio-dia e das treze às dezoito horas. Aos sábados, você trabalha das sete e quarenta e cinco às quatorze horas.",
+   "fala_pronuncia": "Jorge, de terça a sexta, seu horário será das oito ao meio-dia e das treze às dezoito horas. Aos sábados, você trabalha das sete e quarenta e cinco às quatorze horas.",
+   "painel": {
+    "setor": "VENDAS",
+    "nome": "JORGE",
+    "dias": "Terça a sexta",
+    "p1": "08h às 12h",
+    "p2": "13h às 18h",
+    "sab": "07h45 às 14h",
+    "folgas": "domingo e segunda"
+   }
+  },
+  {
+   "id": "c07",
+   "img": "03",
+   "fala": "Vinicius, de terça a sexta, você trabalha das nove às treze horas e das quatorze às dezenove horas. Aos sábados, das sete e quarenta e cinco às quatorze horas.",
+   "fala_pronuncia": "Vinícius, de terça a sexta, você trabalha das nove às treze horas e das quatorze às dezenove horas. Aos sábados, das sete e quarenta e cinco às quatorze horas.",
+   "painel": {
+    "setor": "VENDAS",
+    "nome": "VINICIUS",
+    "dias": "Terça a sexta",
+    "p1": "09h às 13h",
+    "p2": "14h às 19h",
+    "sab": "07h45 às 14h",
+    "folgas": "domingo e segunda"
+   }
+  },
+  {
+   "id": "c08",
+   "img": "04",
+   "fala": "Agora, vamos conferir os horários do nosso administrativo! Adrielly, você trabalha de segunda a sexta, das oito às treze horas e das quatorze às dezessete horas e vinte e quatro minutos.",
+   "fala_pronuncia": "Agora, vamos conferir os horários do nosso administrativo! Adriéli, você trabalha de segunda a sexta, das oito às treze horas e das quatorze às dezessete horas e vinte e quatro minutos.",
+   "painel": {
+    "setor": "ADMINISTRATIVO",
+    "nome": "ADRIELLY",
+    "dias": "Segunda a sexta",
+    "p1": "08h às 13h",
+    "p2": "14h às 17h24",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c09",
+   "img": "03",
+   "fala": "Thaylane, seu horário será de segunda a sexta, das oito ao meio-dia e das treze às dezessete horas e vinte e quatro minutos.",
+   "fala_pronuncia": "Tailâni, seu horário será de segunda a sexta, das oito ao meio-dia e das treze às dezessete horas e vinte e quatro minutos.",
+   "painel": {
+    "setor": "ADMINISTRATIVO",
+    "nome": "THAYLANE",
+    "dias": "Segunda a sexta",
+    "p1": "08h às 12h",
+    "p2": "13h às 17h24",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c10",
+   "img": "04",
+   "fala": "Andressa, você trabalha de segunda a sexta, das nove horas e trinta e seis minutos às quatorze horas e das quinze às dezenove horas.",
+   "fala_pronuncia": "Andressa, você trabalha de segunda a sexta, das nove horas e trinta e seis minutos às quatorze horas e das quinze às dezenove horas.",
+   "painel": {
+    "setor": "ADMINISTRATIVO",
+    "nome": "ANDRESSA",
+    "dias": "Segunda a sexta",
+    "p1": "09h36 às 14h",
+    "p2": "15h às 19h",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c11",
+   "img": "03",
+   "fala": "Isabela, de terça a sexta, seu horário será das oito ao meio-dia e das treze às dezoito horas. Aos sábados, você trabalha das sete e quarenta e cinco às quatorze horas.",
+   "fala_pronuncia": "Isabela, de terça a sexta, seu horário será das oito ao meio-dia e das treze às dezoito horas. Aos sábados, você trabalha das sete e quarenta e cinco às quatorze horas.",
+   "painel": {
+    "setor": "ADMINISTRATIVO",
+    "nome": "ISABELA",
+    "dias": "Terça a sexta",
+    "p1": "08h às 12h",
+    "p2": "13h às 18h",
+    "sab": "07h45 às 14h",
+    "folgas": "domingo e segunda"
+   }
+  },
+  {
+   "id": "c12",
+   "img": "04",
+   "fala": "Bruna, de terça a sexta, você trabalha das nove às treze horas e das quatorze às dezenove horas. Aos sábados, das sete e quarenta e cinco às quatorze horas.",
+   "fala_pronuncia": "Bruna, de terça a sexta, você trabalha das nove às treze horas e das quatorze às dezenove horas. Aos sábados, das sete e quarenta e cinco às quatorze horas.",
+   "painel": {
+    "setor": "ADMINISTRATIVO",
+    "nome": "BRUNA",
+    "dias": "Terça a sexta",
+    "p1": "09h às 13h",
+    "p2": "14h às 19h",
+    "sab": "07h45 às 14h",
+    "folgas": "domingo e segunda"
+   }
+  },
+  {
+   "id": "c13",
+   "img": "03",
+   "fala": "No nosso financeiro, Graciara trabalha de segunda a sexta, das nove às treze horas e das quatorze às dezoito horas e vinte e quatro minutos.",
+   "fala_pronuncia": "No nosso financeiro, Graciára trabalha de segunda a sexta, das nove às treze horas e das quatorze às dezoito horas e vinte e quatro minutos.",
+   "painel": {
+    "setor": "FINANCEIRO",
+    "nome": "GRACIARA",
+    "dias": "Segunda a sexta",
+    "p1": "09h às 13h",
+    "p2": "14h às 18h24",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c14",
+   "img": "04",
+   "fala": "Na supervisão das motos, Iago trabalha de segunda a sexta, das oito ao meio-dia e das treze às dezessete horas e vinte e quatro minutos.",
+   "fala_pronuncia": "Na supervisão das motos, Iago trabalha de segunda a sexta, das oito ao meio-dia e das treze às dezessete horas e vinte e quatro minutos.",
+   "painel": {
+    "setor": "SUPERVISÃO DAS MOTOS",
+    "nome": "IAGO",
+    "dias": "Segunda a sexta",
+    "p1": "08h às 12h",
+    "p2": "13h às 17h24",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c15",
+   "img": "03",
+   "fala": "E nos serviços gerais, Claudia trabalha de segunda a sexta, das nove às treze horas e das quatorze às dezoito horas e vinte e quatro minutos.",
+   "fala_pronuncia": "E nos serviços gerais, Cláudia trabalha de segunda a sexta, das nove às treze horas e das quatorze às dezoito horas e vinte e quatro minutos.",
+   "painel": {
+    "setor": "SERVIÇOS GERAIS",
+    "nome": "CLAUDIA",
+    "dias": "Segunda a sexta",
+    "p1": "09h às 13h",
+    "p2": "14h às 18h24",
+    "sab": null,
+    "folgas": "sábado e domingo"
+   }
+  },
+  {
+   "id": "c16",
+   "img": "02",
+   "fala": "Só reforçando: quem trabalha de segunda a sexta terá folga aos sábados e domingos. Já quem trabalha de terça a sábado terá folga aos domingos e segundas-feiras.",
+   "fala_pronuncia": "Só reforçando: quem trabalha de segunda a sexta terá folga aos sábados e domingos. Já quem trabalha de terça a sábado terá folga aos domingos e segundas-feiras."
+  },
+  {
+   "id": "c17",
+   "img": "05",
+   "fala": "E atenção, pessoal que trabalha aos sábados! Durante o expediente, vocês terão uma pausa de quinze minutos, realizada em horários alternados para mantermos a organização do atendimento.",
+   "fala_pronuncia": "E atenção, pessoal que trabalha aos sábados! Durante o expediente, vocês terão uma pausa de quinze minutos, realizada em horários alternados para mantermos a organização do atendimento."
+  },
+  {
+   "id": "c18",
+   "img": "06",
+   "fala": "Essa mudança também representa um olhar especial para quem faz a Cápua acontecer todos os dias. Queremos que vocês tenham mais tempo para descansar, cuidar da saúde, aproveitar a família e viver momentos importantes fora do trabalho.",
+   "fala_pronuncia": "Essa mudança também representa um olhar especial para quem faz a Cápuua acontecer todos os dias. Queremos que vocês tenham mais tempo para descansar, cuidar da saúde, aproveitar a família e viver momentos importantes fora do trabalho."
+  },
+  {
+   "id": "c19",
+   "img": "07",
+   "fala": "Contamos com a colaboração de todos para que essa nova jornada seja um sucesso. Afinal, são vocês que fazem a Cápua crescer e realizar tantos sonhos. Um grande abraço do Capi e até a próxima!",
+   "fala_pronuncia": "Contamos com a colaboração de todos, pra que essa nova jornada seja um sucesso. Afinal, são vocês que fazem a Cápuua crescer e realizar tantos sonhos. Um grande abraço do Cápi e até a próxima!"
   }
  ]
 }
