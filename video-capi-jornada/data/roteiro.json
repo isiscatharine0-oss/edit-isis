@@ -1,0 +1,216 @@
+{
+ "titulo": "Capi apresenta a nova jornada de trabalho da Cápua",
+ "inicio_jornada": "16/12/2026",
+ "cenas": [
+  {
+   "id": "abertura",
+   "tipo": "abertura",
+   "trechos": [
+    {"tag": "alo", "texto": "Alô, time Cápua!"},
+    {"tag": "capi", "texto": "Capi passando por aqui para contar uma novidade."},
+    {"tag": "data", "texto": "A partir do dia 16 de dezembro, teremos uma nova jornada de trabalho:"},
+    {"tag": "escala", "texto": "a escala 5 por 2, com 42 horas semanais,"},
+    {"tag": "dias", "texto": "cinco dias de trabalho e dois dias de descanso."},
+    {"tag": "bora", "texto": "Bora conferir como ficou o horário de cada um?"}
+   ]
+  },
+  {
+   "id": "thierry", "tipo": "colaborador", "setor": "VENDAS", "nome": "THIERRY", "funcao": "Vendas — Abertura",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "08h", "intervalo": ["12h", "13h"], "saida": "17h24", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "intro", "texto": "Começando pelo nosso time de vendas!"},
+    {"tag": "nome", "texto": "Thierry, você fica responsável pela abertura,"},
+    {"tag": "dias", "texto": "de segunda a sexta,"},
+    {"tag": "manha", "texto": "das oito da manhã ao meio-dia"},
+    {"tag": "tarde", "texto": "e das treze horas às dezessete e vinte e quatro."},
+    {"tag": "folga", "texto": "Suas folgas serão aos sábados e domingos."}
+   ]
+  },
+  {
+   "id": "taina", "tipo": "colaborador", "setor": "VENDAS", "nome": "TAINÁ", "funcao": "Vendas — Intermediário",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "09h", "intervalo": ["13h", "14h"], "saida": "18h24", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "nome", "texto": "Tainá, seu horário será"},
+    {"tag": "dias", "texto": "de segunda a sexta,"},
+    {"tag": "manha", "texto": "das nove da manhã às treze horas"},
+    {"tag": "tarde", "texto": "e das quatorze horas às dezoito e vinte e quatro,"},
+    {"tag": "folga", "texto": "com folgas aos sábados e domingos."}
+   ]
+  },
+  {
+   "id": "diego", "tipo": "colaborador", "setor": "VENDAS", "nome": "DIEGO", "funcao": "Vendas — Fechamento",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "09h36", "intervalo": ["14h", "15h"], "saida": "19h", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "nome", "texto": "Diego, o fechamento fica com você!"},
+    {"tag": "dias", "texto": "De segunda a sexta,"},
+    {"tag": "manha", "texto": "das nove e trinta e seis às quatorze horas"},
+    {"tag": "tarde", "texto": "e das quinze às dezenove horas."},
+    {"tag": "folga", "texto": "Suas folgas também serão aos sábados e domingos."}
+   ]
+  },
+  {
+   "id": "jorge", "tipo": "colaborador", "setor": "VENDAS", "nome": "JORGE", "funcao": "Vendas — Abertura",
+   "dias": [0, 1, 1, 1, 1, 1, 0], "diasTexto": "Terça a sexta-feira",
+   "entrada": "08h", "intervalo": ["12h", "13h"], "saida": "18h", "sabado": ["07h45", "14h"],
+   "folgas": "Domingo e segunda-feira",
+   "trechos": [
+    {"tag": "nome", "texto": "Jorge, seu horário será"},
+    {"tag": "dias", "texto": "de terça a sexta,"},
+    {"tag": "manha", "texto": "das oito da manhã ao meio-dia"},
+    {"tag": "tarde", "texto": "e das treze às dezoito horas."},
+    {"tag": "sab", "texto": "Aos sábados, das sete e quarenta e cinco às quatorze horas."},
+    {"tag": "folga", "texto": "Seus dias de descanso serão domingo e segunda-feira."}
+   ]
+  },
+  {
+   "id": "vinicius", "tipo": "colaborador", "setor": "VENDAS", "nome": "VINICIUS", "funcao": "Vendas — Fechamento",
+   "dias": [0, 1, 1, 1, 1, 1, 0], "diasTexto": "Terça a sexta-feira",
+   "entrada": "09h", "intervalo": ["13h", "14h"], "saida": "19h", "sabado": ["07h45", "14h"],
+   "folgas": "Domingo e segunda-feira",
+   "trechos": [
+    {"tag": "nome", "texto": "Vinicius, você vai trabalhar"},
+    {"tag": "dias", "texto": "de terça a sexta,"},
+    {"tag": "manha", "texto": "das nove da manhã às treze horas"},
+    {"tag": "tarde", "texto": "e das quatorze às dezenove horas."},
+    {"tag": "sab", "texto": "Aos sábados, das sete e quarenta e cinco às quatorze horas,"},
+    {"tag": "folga", "texto": "com folgas aos domingos e às segundas-feiras."}
+   ]
+  },
+  {
+   "id": "adrielly", "tipo": "colaborador", "setor": "ADMINISTRATIVO", "nome": "ADRIELLY", "funcao": "Administrativo — Abertura",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "08h", "intervalo": ["13h", "14h"], "saida": "17h24", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "intro", "texto": "Agora, vamos ao nosso time administrativo!"},
+    {"tag": "nome", "texto": "Adrielly, seu horário será"},
+    {"tag": "dias", "texto": "de segunda a sexta,"},
+    {"tag": "manha", "texto": "das oito da manhã às treze horas"},
+    {"tag": "tarde", "texto": "e das quatorze horas às dezessete e vinte e quatro,"},
+    {"tag": "folga", "texto": "com folgas aos sábados e domingos."}
+   ]
+  },
+  {
+   "id": "thaylane", "tipo": "colaborador", "setor": "ADMINISTRATIVO", "nome": "THAYLANE", "funcao": "Administrativo — Abertura",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "08h", "intervalo": ["12h", "13h"], "saida": "17h24", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "nome", "texto": "Thaylane, você vai trabalhar"},
+    {"tag": "dias", "texto": "de segunda a sexta,"},
+    {"tag": "manha", "texto": "das oito da manhã ao meio-dia"},
+    {"tag": "tarde", "texto": "e das treze horas às dezessete e vinte e quatro."},
+    {"tag": "folga", "texto": "Sábado e domingo são seus dias de descanso!"}
+   ]
+  },
+  {
+   "id": "andressa", "tipo": "colaborador", "setor": "ADMINISTRATIVO", "nome": "ANDRESSA", "funcao": "Administrativo — Fechamento",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "09h36", "intervalo": ["14h", "15h"], "saida": "19h", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "nome", "texto": "Andressa, seu horário será"},
+    {"tag": "dias", "texto": "de segunda a sexta,"},
+    {"tag": "manha", "texto": "das nove e trinta e seis às quatorze horas"},
+    {"tag": "tarde", "texto": "e das quinze às dezenove horas,"},
+    {"tag": "folga", "texto": "com folgas aos sábados e domingos."}
+   ]
+  },
+  {
+   "id": "isabela", "tipo": "colaborador", "setor": "ADMINISTRATIVO", "nome": "ISABELA", "funcao": "Administrativo — Abertura",
+   "dias": [0, 1, 1, 1, 1, 1, 0], "diasTexto": "Terça a sexta-feira",
+   "entrada": "08h", "intervalo": ["12h", "13h"], "saida": "18h", "sabado": ["07h45", "14h"],
+   "folgas": "Domingo e segunda-feira",
+   "trechos": [
+    {"tag": "nome", "texto": "Isabela, você vai trabalhar"},
+    {"tag": "dias", "texto": "de terça a sexta,"},
+    {"tag": "manha", "texto": "das oito da manhã ao meio-dia"},
+    {"tag": "tarde", "texto": "e das treze às dezoito horas."},
+    {"tag": "sab", "texto": "Aos sábados, das sete e quarenta e cinco às quatorze horas."},
+    {"tag": "folga", "texto": "Suas folgas serão aos domingos e às segundas-feiras."}
+   ]
+  },
+  {
+   "id": "bruna", "tipo": "colaborador", "setor": "ADMINISTRATIVO", "nome": "BRUNA", "funcao": "Administrativo — Fechamento",
+   "dias": [0, 1, 1, 1, 1, 1, 0], "diasTexto": "Terça a sexta-feira",
+   "entrada": "09h", "intervalo": ["13h", "14h"], "saida": "19h", "sabado": ["07h45", "14h"],
+   "folgas": "Domingo e segunda-feira",
+   "trechos": [
+    {"tag": "nome", "texto": "Bruna, seu horário será"},
+    {"tag": "dias", "texto": "de terça a sexta,"},
+    {"tag": "manha", "texto": "das nove da manhã às treze horas"},
+    {"tag": "tarde", "texto": "e das quatorze às dezenove horas."},
+    {"tag": "sab", "texto": "Aos sábados, das sete e quarenta e cinco às quatorze horas,"},
+    {"tag": "folga", "texto": "com folgas aos domingos e às segundas-feiras."}
+   ]
+  },
+  {
+   "id": "graciara", "tipo": "colaborador", "setor": "FINANCEIRO", "nome": "GRACIARA", "funcao": "Financeiro",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "09h", "intervalo": ["13h", "14h"], "saida": "18h24", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "nome", "texto": "Graciara, lá do nosso financeiro, seu horário será"},
+    {"tag": "dias", "texto": "de segunda a sexta,"},
+    {"tag": "manha", "texto": "das nove da manhã às treze horas"},
+    {"tag": "tarde", "texto": "e das quatorze horas às dezoito e vinte e quatro."},
+    {"tag": "folga", "texto": "Suas folgas serão aos sábados e domingos."}
+   ]
+  },
+  {
+   "id": "iago", "tipo": "colaborador", "setor": "SUPERVISÃO DAS MOTOS", "nome": "IAGO", "funcao": "Supervisão das motos",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "08h", "intervalo": ["12h", "13h"], "saida": "17h24", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "nome", "texto": "Iago, responsável pela supervisão das nossas motos, você vai trabalhar"},
+    {"tag": "dias", "texto": "de segunda a sexta,"},
+    {"tag": "manha", "texto": "das oito da manhã ao meio-dia"},
+    {"tag": "tarde", "texto": "e das treze horas às dezessete e vinte e quatro,"},
+    {"tag": "folga", "texto": "com folgas aos sábados e domingos."}
+   ]
+  },
+  {
+   "id": "claudia", "tipo": "colaborador", "setor": "SERVIÇOS GERAIS", "nome": "CLAUDIA", "funcao": "Serviços gerais",
+   "dias": [1, 1, 1, 1, 1, 0, 0], "diasTexto": "Segunda a sexta-feira",
+   "entrada": "09h", "intervalo": ["13h", "14h"], "saida": "18h24", "sabado": null,
+   "folgas": "Sábado e domingo",
+   "trechos": [
+    {"tag": "nome", "texto": "Claudia, seu horário será"},
+    {"tag": "dias", "texto": "de segunda a sexta,"},
+    {"tag": "manha", "texto": "das nove da manhã às treze horas"},
+    {"tag": "tarde", "texto": "e das quatorze horas às dezoito e vinte e quatro."},
+    {"tag": "folga", "texto": "Sábado e domingo serão seus dias de descanso!"}
+   ]
+  },
+  {
+   "id": "sabados",
+   "tipo": "sabados",
+   "trechos": [
+    {"tag": "ah", "texto": "Ah, Jorge, Vinicius, Isabela e Bruna,"},
+    {"tag": "atencao", "texto": "atenção a um detalhe importante!"},
+    {"tag": "pausa", "texto": "Aos sábados, vocês terão uma pausa de quinze minutos,"},
+    {"tag": "alternados", "texto": "em horários alternados,"},
+    {"tag": "atendimento", "texto": "para mantermos o atendimento funcionando normalmente."}
+   ]
+  },
+  {
+   "id": "encerramento",
+   "tipo": "encerramento",
+   "trechos": [
+    {"tag": "gostaram", "texto": "Gostaram da novidade?"},
+    {"tag": "tempo", "texto": "Com essa nova jornada, vocês terão mais tempo para descansar,"},
+    {"tag": "familia", "texto": "aproveitar a família e cuidar de vocês mesmos."},
+    {"tag": "etapa", "texto": "Que essa mudança seja o início de uma etapa ainda melhor para todos nós."},
+    {"tag": "conto", "texto": "Conto com vocês, time Cápua!"},
+    {"tag": "abraco", "texto": "Um abraço do Capi!"}
+   ]
+  }
+ ]
+}
